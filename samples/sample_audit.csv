@@ -1,0 +1,3 @@
+﻿sku_id,cn_code,sector,net_mass_tonnes,effective_see_tco2_per_t,gross_embedded_emissions_tco2e,free_allocation_deduction_tco2e,net_cbam_certificates,march_31_2027_50pct_floor_certs,estimated_certificate_cost_eur
+STEEL-HRC-01,72085120,Iron & Steel,320.0,2.035,651.2,427.44,224,112,17584.0
+ALU-INGOT-02,76011010,Aluminium,110.0,9.24,1016.4,162.376,855,428,56430.0

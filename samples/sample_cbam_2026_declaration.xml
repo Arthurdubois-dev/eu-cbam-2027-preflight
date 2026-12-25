@@ -1,0 +1,19 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<CBAMDeclaration xmlns="urn:eu:taxud:cbam:definitive:v1">
+  <DeclarantEORI>FR12345678901234</DeclarantEORI>
+  <ReportingYear>2026</ReportingYear>
+  <ImportedGood>
+    <SKU>STEEL-HRC-01</SKU>
+    <CNCode>72085120</CNCode>
+    <NetMassTonnes>320.0</NetMassTonnes>
+    <SpecificEmbeddedEmissions>1.85</SpecificEmbeddedEmissions>
+    <CarbonPricePaidEUR>0.00</CarbonPricePaidEUR>
+  </ImportedGood>
+  <ImportedGood>
+    <SKU>ALU-INGOT-02</SKU>
+    <CNCode>76011010</CNCode>
+    <NetMassTonnes>110.0</NetMassTonnes>
+    <SpecificEmbeddedEmissions>8.40</SpecificEmbeddedEmissions>
+    <CarbonPricePaidEUR>12.50</CarbonPricePaidEUR>
+  </ImportedGood>
+</CBAMDeclaration>

@@ -1,0 +1,365 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EU CBAM Definitive Regime Certificate Exposure &amp; Feb 1, 2027 Central Platform Simulator</title>
+  <style>
+    :root {
+      --bg: #0b0f17;
+      --card: #131a26;
+      --border: #243044;
+      --text: #e6edf7;
+      --muted: #93a4bd;
+      --accent: #38bdf8;
+      --green: #22c55e;
+      --amber: #f59e0b;
+      --red: #ef4444;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+      padding: 24px 16px;
+    }
+    .container { max-width: 1020px; margin: 0 auto; }
+    .top-banner {
+      background: linear-gradient(90deg, rgba(56, 189, 248, 0.16), rgba(34, 197, 94, 0.12));
+      border: 1px solid rgba(56, 189, 248, 0.45);
+      border-radius: 10px;
+      padding: 12px 16px;
+      margin-bottom: 18px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      font-size: 13.5px;
+    }
+    .top-banner a {
+      background: var(--accent);
+      color: #06101d;
+      font-weight: 700;
+      text-decoration: none;
+      padding: 7px 14px;
+      border-radius: 6px;
+      font-size: 13px;
+    }
+    header {
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 16px;
+      margin-bottom: 24px;
+    }
+    .badge {
+      display: inline-block;
+      background: rgba(56, 189, 248, 0.14);
+      color: var(--accent);
+      border: 1px solid rgba(56, 189, 248, 0.35);
+      padding: 3px 10px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 600;
+      margin-bottom: 8px;
+    }
+    h1 { margin: 4px 0 6px; font-size: 22.5px; }
+    p.sub { margin: 0; color: var(--muted); font-size: 13.5px; }
+    .grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+    }
+    @media (max-width: 780px) { .grid { grid-template-columns: 1fr; } }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 20px;
+    }
+    .card h2 {
+      margin: 0 0 14px;
+      font-size: 14.5px;
+      color: var(--accent);
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+    .field { margin-bottom: 13px; }
+    label {
+      display: block;
+      font-size: 13px;
+      color: var(--muted);
+      margin-bottom: 5px;
+    }
+    input[type="number"], input[type="text"], select {
+      width: 100%;
+      background: #0b0f17;
+      border: 1px solid var(--border);
+      color: var(--text);
+      padding: 9px 12px;
+      border-radius: 8px;
+      font-size: 14px;
+    }
+    .toggle-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 10px 12px;
+      background: #0b0f17;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      margin-bottom: 12px;
+      font-size: 13px;
+    }
+    .hero-box {
+      border-radius: 10px;
+      padding: 16px;
+      margin-bottom: 14px;
+      border: 1px solid rgba(56, 189, 248, 0.4);
+      background: rgba(56, 189, 248, 0.09);
+    }
+    .hero-box.warn {
+      border-color: rgba(245, 158, 11, 0.45);
+      background: rgba(245, 158, 11, 0.12);
+    }
+    .hero-box.danger {
+      border-color: rgba(239, 68, 68, 0.45);
+      background: rgba(239, 68, 68, 0.12);
+    }
+    .hero-box.ok {
+      border-color: rgba(34, 197, 94, 0.45);
+      background: rgba(34, 197, 94, 0.11);
+    }
+    .hero-title { font-size: 11.5px; text-transform: uppercase; color: var(--muted); }
+    .hero-val { font-size: 24px; font-weight: 800; margin: 4px 0; font-variant-numeric: tabular-nums; }
+    .metric {
+      display: flex;
+      justify-content: space-between;
+      padding: 8px 0;
+      border-bottom: 1px dashed var(--border);
+      font-size: 13px;
+    }
+    .metric:last-child { border-bottom: none; }
+    .metric strong { font-variant-numeric: tabular-nums; text-align: right; }
+    .cta-card {
+      margin-top: 24px;
+      background: linear-gradient(135deg, #131c2e 0%, #18263d 100%);
+      border: 1px solid var(--accent);
+      border-radius: 12px;
+      padding: 20px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+    .cta-btn {
+      display: inline-block;
+      background: var(--accent);
+      color: #06101d;
+      font-weight: 700;
+      text-decoration: none;
+      padding: 12px 18px;
+      border-radius: 8px;
+      font-size: 14px;
+    }
+    footer {
+      margin-top: 22px;
+      font-size: 12px;
+      color: var(--muted);
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="top-banner">
+      <span><strong>Customs &amp; Supply Chain Audit:</strong> Need Multi-SKU Shipment Batch Audit + CSV-to-CBAM XML Generator + CI Pipeline?</span>
+      <a id="topCtaLink" href="#" target="_blank" rel="noopener">Multi-SKU Shipment Batch Audit + CI Pipeline ($29)</a>
+    </div>
+
+    <header>
+      <span class="badge">100% Client-Side &bull; Zero EORI / Customs XML Uploads &bull; Reg. (EU) 2023/956 &bull; Feb 1, 2027 Purchase Gate</span>
+      <h1>EU CBAM Definitive Regime Certificate Exposure &amp; Feb 1, 2027 Central Platform Simulator</h1>
+      <p class="sub">Simulate 2026 year-end close (Dec 31, 2026) and 2027 import exposure ahead of the February 1, 2027 CBAM Central Platform certificate sales launch: check the 50-tonne annual mass threshold (Reg. 2025/2083), 2026 (97.5%) vs. 2027 (95.0%) CBAM free-allocation factors, 10%&ndash;30% default-value markups, March 31, 2027 &ge;50% holding checkpoint, and &euro;100/tCO2 non-surrender penalties.</p>
+    </header>
+
+    <div class="grid">
+      <div class="card">
+        <h2>1. 8-Digit CN Sector, Import Mass &amp; Emissions Inputs</h2>
+        <div class="field">
+          <label for="cnSector">CBAM Annex I Sector &amp; Benchmark Preset (8-Digit CN)</label>
+          <select id="cnSector">
+            <option value="iron_steel" data-see="1.85" data-bm="1.370" data-cn="72085120">Iron &amp; Steel — Hot-Rolled Flat Steel (CN 7208 51 20)</option>
+            <option value="aluminium" data-see="8.60" data-bm="1.514" data-cn="76011010">Aluminium — Unwrought Non-Alloy Aluminium (CN 7601 10 10)</option>
+            <option value="cement" data-see="0.82" data-bm="0.766" data-cn="25232900">Cement — Portland Cement Clinker/Grey (CN 2523 29 00)</option>
+            <option value="fertilisers" data-see="2.10" data-bm="1.619" data-cn="31021010">Fertilisers — Urea / Ammonia Nitrogen (CN 3102 10 10)</option>
+            <option value="hydrogen" data-see="9.20" data-bm="6.840" data-cn="28041000">Hydrogen — Industrial Hydrogen (CN 2804 10 00)</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="cnCode">8-Digit EU Combined Nomenclature (CN) Code</label>
+          <input type="text" id="cnCode" value="72085120" maxlength="8" />
+        </div>
+        <div class="field">
+          <label for="importYear">Import &amp; Accrual Year (CBAM Free-Allocation Factor)</label>
+          <select id="importYear">
+            <option value="2026" selected>2026 Imports (97.5% Free Allocation &rarr; 2.5% Phase-In)</option>
+            <option value="2027">2027 Imports (95.0% Free Allocation &rarr; 5.0% Phase-In)</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="netMassTonnes">Annual Imported Net Mass (Metric Tonnes, 50t De Minimis Gate)</label>
+          <input type="number" id="netMassTonnes" value="420" min="0" step="10" />
+        </div>
+        <div class="field">
+          <label for="specificEmissions">Specific Embedded Emissions (tCO2e / tonne product)</label>
+          <input type="number" id="specificEmissions" value="1.85" min="0" step="0.01" />
+        </div>
+        <div class="field">
+          <label for="euEtsPrice">EU ETS Weekly Auction Reference Price (&euro; / tCO2)</label>
+          <input type="number" id="euEtsPrice" value="78.50" min="0" step="0.50" />
+        </div>
+        <div class="field">
+          <label for="carbonPaidAbroad">Carbon Price Effectively Paid in Country of Origin (&euro; / tCO2)</label>
+          <input type="number" id="carbonPaidAbroad" value="0.00" min="0" step="0.50" />
+        </div>
+        <div class="field">
+          <label for="defaultMarkup">Unverified Data Default-Value Markup (2026: +10% | 2027: +20% | 2028+: +30%)</label>
+          <select id="defaultMarkup">
+            <option value="0">0% — Accredited Verifier Actual Installation Data</option>
+            <option value="10" selected>10% — 2026 Default-Value Markup (Unverified Supplier Data)</option>
+            <option value="20">20% — 2027 Default-Value Markup (Unverified Supplier Data)</option>
+            <option value="30">30% — 2028+ Escalated Default-Value Markup</option>
+          </select>
+        </div>
+        <div class="toggle-row">
+          <span>Simulate March 31, 2027 &ge;50% YTD Certificate Holding Shortfall (&euro;100/tCO2)</span>
+          <input type="checkbox" id="simulateShortfall" />
+        </div>
+      </div>
+
+      <div class="card">
+        <h2>2. Feb 1, 2027 Central Platform Certificate &amp; Penalty Verdict</h2>
+        <div id="heroBox" class="hero-box">
+          <div class="hero-title">Total CBAM Certificate Cash Liability (Feb 1, 2027 Gate)</div>
+          <div id="heroHeadline" class="hero-val">&euro;23,772.93</div>
+          <div id="heroDetail" style="font-size:13px;color:var(--muted);"></div>
+        </div>
+
+        <div class="metric"><span>50-Tonne Mass-Based Exemption Check</span><strong id="deMinimisOut">IN SCOPE (&gt;50t Annual Mass)</strong></div>
+        <div class="metric"><span>8-Digit CN Code Format Check</span><strong id="cnStatusOut">VALID (8-Digit CN)</strong></div>
+        <div class="metric"><span>Effective Specific Emissions (incl. Markup)</span><strong id="effSeeOut">2.035 tCO2e/t</strong></div>
+        <div class="metric"><span>Gross Embedded Emissions (Mass &times; SEE)</span><strong id="grossEmOut">854.70 tCO2e</strong></div>
+        <div class="metric"><span>Free-Allocation Adjustment (Benchmark &times; Factor)</span><strong id="freeAllocOut">-561.02 tCO2e</strong></div>
+        <div class="metric"><span>Net CBAM Certificates Required (1 Cert = 1 tCO2e)</span><strong id="netCertsOut">294 Certificates</strong></div>
+        <div class="metric"><span>March 31, 2027 &ge;50% YTD Holding Floor</span><strong id="q1FloorOut">147 Certificates (&euro;11,539.50)</strong></div>
+        <div class="metric"><span>Non-Surrender / Shortfall Penalty (&euro;100/tCO2)</span><strong id="penaltyOut">&euro;0.00</strong></div>
+      </div>
+    </div>
+
+    <div class="cta-card">
+      <div>
+        <strong style="font-size:16px;display:block;margin-bottom:4px;">Importing Multiple CN SKUs or Submitting CBAM Registry XMLs?</strong>
+        <span style="font-size:13px;color:var(--muted);">Get the EU CBAM 2027 Pro Pack ($29): XXE-safe Python CLI + multi-SKU CSV-to-CBAM XML generator + sample fixtures + GitHub Action CI YAML.</span>
+      </div>
+      <a id="ctaLink" class="cta-btn" href="#" target="_blank" rel="noopener">Get EU CBAM Pro Pack ($29)</a>
+    </div>
+
+    <footer>
+      100% browser-local Reg. (EU) 2023/956 simulator; zero EORI numbers, supplier installations, or customs XMLs leave your machine. MIT Repo: <span id="repoFooter"></span> | Support: arthurdubois.work@gmail.com
+    </footer>
+  </div>
+
+  <script>
+    const REPO_URL = "https://" + "github.com" + "/Arthurdubois-dev/eu-cbam-2027-preflight";
+    const GUMROAD_URL = "https://" + "gumroad.com" + "/l/eu-cbam-2027-pro-pack";
+    document.getElementById("ctaLink").href = GUMROAD_URL;
+    document.getElementById("topCtaLink").href = GUMROAD_URL;
+    document.getElementById("repoFooter").textContent = REPO_URL;
+
+    function fmtEur(n) {
+      return "\u20AC" + Number(n).toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+    }
+
+    document.getElementById("cnSector").addEventListener("change", function () {
+      const opt = this.options[this.selectedIndex];
+      document.getElementById("cnCode").value = opt.getAttribute("data-cn");
+      document.getElementById("specificEmissions").value = opt.getAttribute("data-see");
+      recalculate();
+    });
+
+    function recalculate() {
+      const sectorSelect = document.getElementById("cnSector");
+      const opt = sectorSelect.options[sectorSelect.selectedIndex];
+      const benchmark = parseFloat(opt.getAttribute("data-bm")) || 1.37;
+
+      const cnCode = (document.getElementById("cnCode").value || "").trim();
+      const cnValid = /^\d{8}$/.test(cnCode);
+
+      const year = document.getElementById("importYear").value;
+      const cbamFactor = year === "2027" ? 0.95 : 0.975;
+
+      const mass = Math.max(0, Number(document.getElementById("netMassTonnes").value) || 0);
+      const rawSee = Math.max(0, Number(document.getElementById("specificEmissions").value) || 0);
+      const etsPrice = Math.max(0, Number(document.getElementById("euEtsPrice").value) || 0);
+      const carbonPaid = Math.max(0, Number(document.getElementById("carbonPaidAbroad").value) || 0);
+      const markupPct = Math.max(0, Number(document.getElementById("defaultMarkup").value) || 0);
+      const simShortfall = document.getElementById("simulateShortfall").checked;
+
+      const isExempt = mass <= 50;
+      const effSee = rawSee * (1 + markupPct / 100);
+      const grossEmissions = isExempt ? 0 : mass * effSee;
+      const freeAllocDeduction = isExempt ? 0 : mass * benchmark * cbamFactor;
+      const netEmissions = Math.max(0, grossEmissions - freeAllocDeduction);
+      const netCerts = Math.ceil(netEmissions);
+
+      const effectiveCertPrice = Math.max(0, etsPrice - carbonPaid);
+      const totalCertCost = Math.round(netCerts * effectiveCertPrice * 100) / 100;
+
+      const q1FloorCerts = Math.ceil(netCerts * 0.5);
+      const q1FloorCost = Math.round(q1FloorCerts * effectiveCertPrice * 100) / 100;
+      const penalty = simShortfall ? q1FloorCerts * 100 : 0;
+
+      document.getElementById("deMinimisOut").textContent = isExempt
+        ? "EXEMPT (<= 50t Mass Threshold)"
+        : "IN SCOPE (" + mass.toLocaleString("en-US") + "t > 50t)";
+      document.getElementById("cnStatusOut").textContent = cnValid
+        ? "VALID (CN " + cnCode + ")"
+        : "INVALID (Must be 8 digits)";
+      document.getElementById("effSeeOut").textContent = effSee.toFixed(3) + " tCO2e/t";
+      document.getElementById("grossEmOut").textContent = grossEmissions.toFixed(2) + " tCO2e";
+      document.getElementById("freeAllocOut").textContent = "-" + freeAllocDeduction.toFixed(2) + " tCO2e";
+      document.getElementById("netCertsOut").textContent = netCerts.toLocaleString("en-US") + " Certificates";
+      document.getElementById("q1FloorOut").textContent = q1FloorCerts.toLocaleString("en-US") + " Certs (" + fmtEur(q1FloorCost) + ")";
+      document.getElementById("penaltyOut").textContent = fmtEur(penalty);
+
+      const heroBox = document.getElementById("heroBox");
+      const headline = document.getElementById("heroHeadline");
+      const detail = document.getElementById("heroDetail");
+
+      headline.textContent = fmtEur(totalCertCost + penalty);
+      if (!cnValid || penalty > 0) {
+        heroBox.className = "hero-box danger";
+        detail.textContent = !cnValid
+          ? "Customs / CBAM Registry rejection blocker: Combined Nomenclature (CN) code must be exactly 8 numeric digits."
+          : "Includes " + fmtEur(penalty) + " statutory non-surrender / Q1 50% holding shortfall penalty (€100/tCO2 under Art. 26 Reg. 2023/956, without relieving surrender obligation).";
+      } else if (isExempt) {
+        heroBox.className = "hero-box ok";
+        detail.textContent = "Cumulative annual import mass (" + mass + "t) is at or below the 50-tonne CBAM single mass-based threshold (except electricity/hydrogen).";
+      } else if (markupPct > 0) {
+        heroBox.className = "hero-box warn";
+        detail.textContent = "Purchase window opens Feb 1, 2027 on CBAM Central Platform. Unverified data adds +" + markupPct + "% default markup; hold >= " + q1FloorCerts + " certs by March 31, 2027.";
+      } else {
+        heroBox.className = "hero-box ok";
+        detail.textContent = "Verified actual emissions: " + netCerts + " CBAM certificates @ " + fmtEur(effectiveCertPrice) + "/tCO2. Central Platform sales open Feb 1, 2027; hold >= " + q1FloorCerts + " certs by Mar 31, 2027.";
+      }
+    }
+
+    document.querySelectorAll("input, select").forEach(el => el.addEventListener("input", recalculate));
+    recalculate();
+  </script>
+</body>
+</html>
+

@@ -1,0 +1,13 @@
+﻿# eu-cbam-2027-preflight
+> XXE-safe zero-dependency MIT-licensed EU Carbon Border Adjustment Mechanism (CBAM, Regulation (EU) 2023/956) definitive regime simulator, February 1, 2027 Central Platform certificate calculator, and offline 8-digit CN code / XML pre-flight CLI.
+
+## Core Capabilities
+- Validates 8-digit Combined Nomenclature (CN) codes, EU EORI identifiers, the 50-tonne annual mass threshold (Reg. 2025/2083), 2026 (97.5%) vs. 2027 (95.0%) CBAM free-allocation phase-in factors, 10%-30% default-value markups on unverified installation emissions, March 31, 2027 >=50% YTD holding checkpoints, and €100/tCO2 non-surrender penalties.
+- Parses CBAM declaration XMLs and shipment CSVs offline using Python standard libraries while blocking <!DOCTYPE> and <!ENTITY> XXE payloads.
+
+## Links
+- Live Client-Side Simulator: https://arthurdubois-dev.github.io/eu-cbam-2027-preflight/
+- Source Repository (MIT): https://github.com/Arthurdubois-dev/eu-cbam-2027-preflight
+- Commercial Pro Pack ( ZIP Bundle): https://gumroad.com/l/szprhx
+- Maintainer Support: arthurdubois.work@gmail.com
+
